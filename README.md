@@ -1,6 +1,6 @@
 # Memorization Game
  
-A Pokémon memory card game built with React and Vite. Click every Pokémon once without repeating a pick. Click the same one twice and your score resets.
+A Pokémon memory card game built with React and Vite. Click every Pokémon once without repeating a pick. Click the same one twice and your score resets. This is a part of The Odin Project full stack course.
  
 ## Demo
  
