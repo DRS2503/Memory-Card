@@ -3,21 +3,8 @@
 A Pokémon memory card game built with React and Vite. Click every Pokémon once without repeating a pick. Click the same one twice and your score resets. This is a part of The Odin Project full stack course.
  
 ## Demo
- 
-<!--
-  Add your demo video here. Pick one option and delete the rest:
- 
-  Option 1 (GitHub): edit this file on github.com, drag and drop your .mp4
-  into the editor, and GitHub will insert a link that renders as a video player.
- 
-  Option 2 (local file): 
-  <video src="./demo/demo.mp4" controls width="100%"></video>
- 
-  Option 3 (YouTube): 
-  [![Demo video](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
--->
- 
-_Demo video coming soon._
+
+https://github.com/user-attachments/assets/d417694d-9f31-4ef4-aa14-dba40c0a0b4a
  
 ## How to Play
  
