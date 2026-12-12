@@ -1,4 +1,3 @@
-import bulbasaur from '../assets/Happy-Bulbasaur.jpg'
 export function Card({ onClickHandler, pokemon }) {
 
   return (
